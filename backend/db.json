@@ -1,0 +1,44 @@
+{
+  "users": [
+    { "id": "u1", "name": "Alice Smith", "avatar": "https://i.pravatar.cc/150?u=a042581f4e29026024d" },
+    { "id": "u2", "name": "Bob Jones", "avatar": "https://i.pravatar.cc/150?u=a042581f4e29026704d" },
+    { "id": "u3", "name": "Charlie Brown", "avatar": "https://i.pravatar.cc/150?u=a04258114e29026702d" }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "Design the new landing page",
+      "dueDate": "2026-03-01T00:00:00.000Z",
+      "status": "in-progress",
+      "assigneeId": "u1",
+      "createdAt": "2026-02-20T10:00:00.000Z",
+      "comments": [
+        {
+          "id": "c1",
+          "taskId": "t1",
+          "userId": "u2",
+          "text": "Looks great so far, Alice!",
+          "createdAt": "2026-02-21T14:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "title": "Set up PostgreSQL Database",
+      "dueDate": "2026-02-28T00:00:00.000Z",
+      "status": "to-do",
+      "assigneeId": "u2",
+      "createdAt": "2026-02-22T09:15:00.000Z",
+      "comments": []
+    },
+    {
+      "id": "t3",
+      "title": "Write Unit Tests for Auth",
+      "dueDate": "2026-02-25T00:00:00.000Z",
+      "status": "done",
+      "assigneeId": "u3",
+      "createdAt": "2026-02-18T11:00:00.000Z",
+      "comments": []
+    }
+  ]
+}
